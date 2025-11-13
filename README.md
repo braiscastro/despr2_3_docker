@@ -26,6 +26,9 @@ crea una VM con Ubuntu Server e instala Docker:
   Sitio Nginx: además del bind mount al sitio, necesitamos un server block personalizado. Crea el
   archivo nginx/default.conf con el siguiente contenido:
 
+   ![Captura 1](https://github.com/braiscastro/despr2_3_docker/blob/main/img/Captura%201.png)
+
+
 3. Verificar
   Contenedores en ejecución:
 
