@@ -37,18 +37,23 @@ crea una VM con Ubuntu Server e instala Docker:
     Comprueba navegación, imágenes y estilos
     Logs (opcional): docker logs -f apache-a23
   
-  
+  ![Captura 3](https://github.com/braiscastro/despr2_3_docker/blob/main/img/Captura%203.png)
   
   Sitio Nginx:
     Abre http://localhost:8084
     Comprueba navegación, imágenes y estilos
     Logs (opcional): docker logs -f nginx-a24
 
+  ![Captura 4](https://github.com/braiscastro/despr2_3_docker/blob/main/img/Captura%204.png) 
+
+
 4. Alternativamente, usar Docker Compose. Vamos a añadir Healthcheck y restart policy, es decir,
 asegurarnos de que los contenedores se reinicien automáticamente si fallan y de que se realicen
 comprobaciones de salud.
 Crea docker-compose.yml:
 
-Una vez creado el archivo, ejecutar:
+*Aqui se me olvidaron la gran mayoria de las capturas
 
-Verás el contenedor en ejecución con health status healthy si todo va bien.
+
+![Captura 5](https://github.com/braiscastro/despr2_3_docker/blob/main/img/Captura%201.png)
+
